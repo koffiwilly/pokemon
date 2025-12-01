@@ -1,1 +1,66 @@
 GET https://pokeapi.co/api/v2/pokemon/pikachu
+
+###
+
+POST http://localhost:1337/api/pokemons
+Content-Type: application/json
+
+{
+  "data": {
+    "noms": "toto",
+    "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/25.png"
+  }
+}
+###
+
+POST http://localhost:1337/api/pokemons
+Content-Type: application/json
+
+{
+  "data": {
+    "noms": "salamech",
+    "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/female/25.png"
+  }
+}
+###
+
+POST http://localhost:1337/api/pokemons
+Content-Type: application/json
+
+{
+  "data": {
+    "noms": "lika",
+    "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/25.gif"
+  }
+}
+###
+
+POST http://localhost:1337/api/pokemons
+Content-Type: application/json
+
+{
+  "data": {
+    "noms": "david",
+    "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png"
+  }
+}
+###
+
+POST http://localhost:1337/api/pokemons
+Content-Type: application/json
+
+{
+  "data": {
+    "noms": "pikachu",
+    "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/25.png"
+  }
+}
+###
+
+
+GET http://localhost:1337/api/pokemons
+
+###
+
+GET http://localhost:1337/api/pokemons/ky2wdgs4yveq5y1qlt9xuhod
+
